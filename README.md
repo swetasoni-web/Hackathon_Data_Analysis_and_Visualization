@@ -35,7 +35,7 @@ This project focuses on Exploratory Data Analysis (EDA) of a Hackathon dataset u
 ## Visualizations
 - Pie Chart: Online vs Other Hackathon Locations
 
-  ![image alt]("https://github.com/swetasoni-web/Hackathon_Data_Analysis_and_Visualization/blob/84cc55503943042a687ebb13855c294e5fd70316/Pie%20chart.png")
+  ![image alt](https://github.com/swetasoni-web/Hackathon_Data_Analysis_and_Visualization/blob/919cbce1cd062e0e0d542354e1b4c595ace2610b/Pie%20chart.png)
   
 - Heatmap: Missing Values Analysis
 
