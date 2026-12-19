@@ -39,7 +39,7 @@ This project focuses on Exploratory Data Analysis (EDA) of a Hackathon dataset u
   
 - Heatmap: Missing Values Analysis
 
-   ![image alt]("")
+   ![image alt](https://github.com/swetasoni-web/Hackathon_Data_Analysis_and_Visualization/blob/68d6190f2068c6ce21749c4fc1d1cd25ef20ea29/Heatmap.png)
 
 
 ## Learning Outcomes
